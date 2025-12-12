@@ -1,0 +1,8 @@
+PySide6
+pyserial
+Adafruit-Blinka
+adafruit-circuitpython-ads1x15
+setuptools
+opencv-python
+ultralytics
+

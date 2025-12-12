@@ -1,0 +1,27 @@
+sudo systemctl status forkui.service
+
+ls /etc/systemd/system/forkui.service
+
+systemctl list-unit-files | grep fork
+
+cat ~/.config/autostart/ForkUI.desktop
+
+ls /etc/xdg/autostart | grep -i fork
+
+ls /usr/share/applications | grep -i fork
+
+sudo systemctl stop forkui.service
+
+sudo systemctl disable forkui.service
+
+sudo rm /etc/systemd/system/forkui.service
+
+sudo systemctl daemon-reload
+
+sudo systemctl status forkui.service
+
+cat ~/.config/autostart/ForkUI.desktop
+
+rm ~/.config/autostart/ForkUI.desktop
+
+sudo reboot
